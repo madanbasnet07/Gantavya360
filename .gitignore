@@ -36,3 +36,6 @@ Thumbs.db
 coverage/
 .pytest_cache/
 *.log
+
+# Raw datasets
+datasets/raw/
