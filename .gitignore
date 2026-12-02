@@ -39,3 +39,7 @@ coverage/
 
 # Raw datasets
 datasets/raw/
+
+# Generated datasets and ML models
+datasets/processed/
+machine_learning/models/
