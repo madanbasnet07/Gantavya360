@@ -23,7 +23,26 @@ print("GANTAVYA360 - DESTINATION DATA CLEANING")
 print("=" * 60)
 
 # Exclude confirmed foreign destination
+# Confirmed foreign destinations
+# ID 487: Askot Sanctuary, India
 excluded_ids = [487]
+
+# Katarniaghat Wildlife Sanctuary, India
+# Source:
+# https://bahraich.nic.in/tourist-place/katarniaghat-wildlife-sanctuary/
+
+foreign_records = df[
+    df["destination_name"]
+    .str.strip()
+    .str.casefold()
+    .eq("katarniaghat wildlife sanctuary, bahraich")
+]
+
+excluded_ids.extend(
+    foreign_records["destination_id"].tolist()
+)
+
+excluded_ids = sorted(set(excluded_ids))
 
 excluded = df[
     df["destination_id"].isin(excluded_ids)
