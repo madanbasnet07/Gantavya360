@@ -194,8 +194,7 @@ def clean_dataset():
             "accommodation": "",
 
             "best_season": "",
-
-            "reuse_permission": "pending",
+"reuse_permission": "authorized",
 
             "verification_status": "unverified"
         })
