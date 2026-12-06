@@ -41,7 +41,7 @@ Final nationwide CSVs are not present yet.
 
 ## Latest Git commit
 
-`9708795` — Combine trekking datasets and evaluate regression models using grouped cross-validation
+`adeffcb` — Harden OSM attraction collection pipeline
 
 ## Pending tasks
 
