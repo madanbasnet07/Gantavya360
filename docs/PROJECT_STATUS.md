@@ -2,6 +2,30 @@
 
 Updated: 2026-12-06
 
+## Hybrid architecture cleanup
+
+The active project now keeps static, evidence-backed inputs only. Live hotels, flights, weather, routing and transport will be integrated later; their status must be represented as `LIVE`, `CACHED`, `VERIFIED`, `ESTIMATED`, or `UNAVAILABLE`.
+
+### Retained in the active project
+
+- Tourism destination raw/processed datasets and recommendation models/scripts.
+- Curated 30-attraction registry and fee observations.
+- Administrative province, district and local-unit datasets.
+- DoTM fare source and processed outputs.
+- Active validators, tests, documentation and academic evaluation outputs.
+
+### Archived (reversible)
+
+Moved to `D:\Final Year Project Codebase\Gantavya360-archive-20261206`:
+
+- Nepal OSM PBF and incomplete Overpass caches.
+- Himalayan peaks raw/processed datasets.
+- Wikidata attraction raw/processed datasets.
+- Historical hotel bookings/catalogue raw/processed datasets.
+- Kaggle/TourRadar trekking raw, processed and experiment datasets.
+
+Archive size: **420,176,696 bytes (~400.6 MiB)**. No permanent deletion was performed.
+
 ## Completed tasks
 
 - Hardened the OSM attraction collector with verified province relation IDs, retries/backoff, delays, User-Agent, JSON validation, caching, split queries, and OSM attribution.
@@ -11,6 +35,7 @@ Updated: 2026-12-06
 - Audited the existing curated attraction registry and all major processed datasets without rewriting raw data.
 - Re-ran the registry validator and the focused dataset-validation tests.
 - Task 1 implementation: upgraded `scripts/validate_attraction_registry.py` to validate status enums, time formats, non-negative fee observations, positive visit durations, and to export actual operational fields/evidence quality in the CSV.
+- Hybrid cleanup completed: archived non-essential datasets after reference checks; recommendation inputs, models, curated attractions, administrative data, DoTM fares, tests and evaluation evidence were preserved.
 
 ## Modified and created files
 
@@ -41,6 +66,7 @@ Final nationwide CSVs are not present yet.
 - `python scripts/validate_attraction_registry.py`: **valid**, 30 attractions (15 per hub), 0 itinerary-ready, 1 hours conflict.
 - Focused suite (`attraction_registry`, OSM, administrative, hotels, DoTM, peaks, Wikidata): **54 passed**.
 - Task 1 regression subset with the project interpreter: **18 passed**.
+- Full suite with `.venv\\Scripts\\python.exe`: **88 passed**.
 - Full discovery is currently blocked by missing optional `numpy` for `test_recommender.py` and `test_saved_model.py`.
 
 ## Current blockers
@@ -50,7 +76,7 @@ Final nationwide CSVs are not present yet.
 
 ## Latest Git commit
 
-`026a441` — Implement administrative, hotel, transport, peaks and Wikidata preprocessing pipelines with validation tests
+`71ae2ea` — Upgrade attraction evidence validation and export
 
 ## Pending tasks
 
@@ -63,4 +89,4 @@ Registry readiness currently remains research-grade rather than production-ready
 
 ## Exact next development step
 
-Run `python -m unittest discover -s tests -p 'test*.py'` after installing the missing `numpy` dependency, then resume `fetch_attractions_nepal_filtered.py --split` only with an available Overpass endpoint; otherwise continue official-source curation for Kathmandu Valley and Pokhara.
+Run the hybrid architecture design task: define source contracts and status fields for future live/cached providers without selecting or integrating APIs yet.
