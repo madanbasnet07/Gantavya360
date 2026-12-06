@@ -1,0 +1,23 @@
+erDiagram
+  USER ||--o| USER_PREFERENCE : has
+  USER ||--o{ TRIP : saves
+  USER ||--o{ FAVORITE : creates
+  USER ||--o{ RECOMMENDATION_REQUEST : requests
+  PROVINCE ||--o{ DISTRICT : contains
+  DISTRICT ||--o{ LOCAL_UNIT : contains
+  PROVINCE ||--o{ DESTINATION : contains
+  DESTINATION ||--o{ FAVORITE : receives
+  DESTINATION ||--o{ RECOMMENDATION_ITEM : recommended
+  DESTINATION o|--o{ ATTRACTION : maps
+  ATTRACTION ||--o{ ADMISSION_FEE : has
+  ATTRACTION ||--o{ OPENING_HOUR : follows
+  ATTRACTION ||--o{ ACCESS_RULE : has
+  TRIP ||--o{ TRIP_ATTRACTION : selects
+  ATTRACTION ||--o{ TRIP_ATTRACTION : selected
+  TRIP ||--o{ ITINERARY_DAY : contains
+  ITINERARY_DAY ||--o{ ITINERARY_ACTIVITY : schedules
+  TRIP ||--o{ BUDGET_ITEM : includes
+  TRIP ||--o{ TRANSPORT_OPTION : considers
+  TRIP ||--o{ ACCOMMODATION_OPTION : considers
+  DATA_SOURCE ||--o{ DATA_OBSERVATION : supports
+  API_PROVIDER ||--o{ API_CACHE : supplies

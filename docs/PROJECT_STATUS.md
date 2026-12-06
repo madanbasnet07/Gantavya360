@@ -2,6 +2,10 @@
 
 Updated: 2026-12-06
 
+## Phase 6 architecture design
+
+Completed the practical modular-Django-monolith architecture and database/API design. Added role flows, provider-neutral status handling, PostgreSQL schema, REST contracts, Mermaid diagrams and an implementation roadmap. No Django project, migrations, Supabase connection, frontend, API integration or model retraining was started.
+
 ## API feasibility recorded
 
 Manual API feasibility testing completed in the normal VS Code environment on 2026-12-06 has been documented in `docs/API_INTEGRATION_PLAN.md`. No API integrations were implemented or re-tested in the restricted environment. `.env.example` contains placeholders only; real credentials remain private.
@@ -41,6 +45,7 @@ Archive size: **420,176,696 bytes (~400.6 MiB)**. No permanent deletion was perf
 - Task 1 implementation: upgraded `scripts/validate_attraction_registry.py` to validate status enums, time formats, non-negative fee observations, positive visit durations, and to export actual operational fields/evidence quality in the CSV.
 - Hybrid cleanup completed: archived non-essential datasets after reference checks; recommendation inputs, models, curated attractions, administrative data, DoTM fares, tests and evaluation evidence were preserved.
 - Recorded successful Open-Meteo, HeiGIT/OpenRouteService, LiteAPI sandbox, ExchangeRate-API, Nepgram and map feasibility results, plus Nepal Rastra Bank timeout and all provider limitations.
+- Phase 6 design documents created: `docs/SYSTEM_ARCHITECTURE.md`, `docs/DATABASE_DESIGN.md`, `docs/API_ENDPOINTS.md`, `docs/USER_FLOW.md`, `docs/IMPLEMENTATION_ROADMAP.md`, `docs/diagrams/system_architecture.mmd`, and `docs/diagrams/database_erd.mmd`.
 
 ## Modified and created files
 
@@ -72,6 +77,7 @@ Final nationwide CSVs are not present yet.
 - Focused suite (`attraction_registry`, OSM, administrative, hotels, DoTM, peaks, Wikidata): **54 passed**.
 - Task 1 regression subset with the project interpreter: **18 passed**.
 - Full suite with `.venv\\Scripts\\python.exe`: **88 passed**.
+- Phase 6 documentation change: no runtime behavior changed; existing suite remains **88 passed**.
 - Full discovery is currently blocked by missing optional `numpy` for `test_recommender.py` and `test_saved_model.py`.
 
 ## Current blockers
@@ -81,7 +87,7 @@ Final nationwide CSVs are not present yet.
 
 ## Latest Git commit
 
-`71ae2ea` — Upgrade attraction evidence validation and export
+`b9b9dff` — Document API feasibility and integration plan
 
 ## Pending tasks
 
@@ -94,4 +100,4 @@ Registry readiness currently remains research-grade rather than production-ready
 
 ## Exact next development step
 
-Design Django data models and provider-neutral service contracts for `LIVE`, `CACHED`, `VERIFIED`, `ESTIMATED`, and `UNAVAILABLE` values; do not implement provider calls until production authorization is resolved.
+Begin implementation roadmap step 1: initialize the modular Django project and environment configuration only after reviewing the proposed schema and endpoint contracts.

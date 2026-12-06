@@ -1,0 +1,14 @@
+flowchart LR
+  UI[React Vite Tailwind Leaflet] --> API[Django REST Framework]
+  API --> AUTH[Accounts and roles]
+  API --> CAT[Catalog and evidence]
+  API --> PLAN[Planner and budget]
+  API --> REC[Hybrid recommender]
+  API --> INT[Provider-neutral integrations]
+  AUTH --> DB[(PostgreSQL / Supabase)]
+  CAT --> DB
+  PLAN --> DB
+  REC --> MODEL[Existing scikit-learn model]
+  INT --> CACHE[API cache table]
+  INT --> LIVE[Approved live providers]
+  DB --> STATIC[Static verified datasets]
