@@ -2,6 +2,10 @@
 
 Updated: 2026-12-06
 
+## API feasibility recorded
+
+Manual API feasibility testing completed in the normal VS Code environment on 2026-12-06 has been documented in `docs/API_INTEGRATION_PLAN.md`. No API integrations were implemented or re-tested in the restricted environment. `.env.example` contains placeholders only; real credentials remain private.
+
 ## Hybrid architecture cleanup
 
 The active project now keeps static, evidence-backed inputs only. Live hotels, flights, weather, routing and transport will be integrated later; their status must be represented as `LIVE`, `CACHED`, `VERIFIED`, `ESTIMATED`, or `UNAVAILABLE`.
@@ -36,6 +40,7 @@ Archive size: **420,176,696 bytes (~400.6 MiB)**. No permanent deletion was perf
 - Re-ran the registry validator and the focused dataset-validation tests.
 - Task 1 implementation: upgraded `scripts/validate_attraction_registry.py` to validate status enums, time formats, non-negative fee observations, positive visit durations, and to export actual operational fields/evidence quality in the CSV.
 - Hybrid cleanup completed: archived non-essential datasets after reference checks; recommendation inputs, models, curated attractions, administrative data, DoTM fares, tests and evaluation evidence were preserved.
+- Recorded successful Open-Meteo, HeiGIT/OpenRouteService, LiteAPI sandbox, ExchangeRate-API, Nepgram and map feasibility results, plus Nepal Rastra Bank timeout and all provider limitations.
 
 ## Modified and created files
 
@@ -89,4 +94,4 @@ Registry readiness currently remains research-grade rather than production-ready
 
 ## Exact next development step
 
-Run the hybrid architecture design task: define source contracts and status fields for future live/cached providers without selecting or integrating APIs yet.
+Design Django data models and provider-neutral service contracts for `LIVE`, `CACHED`, `VERIFIED`, `ESTIMATED`, and `UNAVAILABLE` values; do not implement provider calls until production authorization is resolved.
