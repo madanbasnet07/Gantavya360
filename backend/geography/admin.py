@@ -1,3 +1,3 @@
 from django.contrib import admin
-
-# Register your models here.
+from .models import Province, District, LocalUnit
+admin.site.register([Province, District, LocalUnit])

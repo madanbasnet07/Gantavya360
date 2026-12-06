@@ -2,6 +2,10 @@
 
 Updated: 2026-12-06
 
+## Phase 8 core domain models and imports
+
+Implemented the first database model batch and idempotent `import_project_data` management command. Local SQLite migrations and imports are complete; Supabase, live integrations, itinerary/budget algorithms and frontend remain deferred.
+
 ## Phase 7 backend foundation
 
 Initialized the Django REST Framework modular monolith in `backend/` with a custom user model, environment-driven settings, SQLite development configuration, PostgreSQL/Supabase configuration hooks, JWT/DRF/CORS settings, versioned health endpoints, logging, migrations and setup documentation. No domain models, Supabase connection, dataset imports, live integrations or frontend work were added.
@@ -84,6 +88,7 @@ Final nationwide CSVs are not present yet.
 - Full suite with `.venv\\Scripts\\python.exe`: **88 passed**.
 - Phase 6 documentation change: no runtime behavior changed; existing suite remains **88 passed**.
 - Django checks: **no issues**; initial migrations applied successfully; backend tests: **2 passed**.
+- Phase 8: migrations applied; dry-run passed; actual and repeated imports completed; backend tests **4 passed**; existing project suite **88 passed**.
 - Full discovery is currently blocked by missing optional `numpy` for `test_recommender.py` and `test_saved_model.py`.
 
 ## Current blockers
@@ -93,7 +98,7 @@ Final nationwide CSVs are not present yet.
 
 ## Latest Git commit
 
-`1992472` — Add Phase 6 system architecture and database design
+`6caa5d3` — Initialize Django REST backend foundation
 
 ## Pending tasks
 
@@ -106,4 +111,4 @@ Registry readiness currently remains research-grade rather than production-ready
 
 ## Exact next development step
 
-Implement database models and migrations in small domain batches, beginning with geography, catalog/evidence and accounts/preferences.
+Add model-backed catalog/evidence serializers and read-only REST endpoints, then add idempotent import assertions to CI.
