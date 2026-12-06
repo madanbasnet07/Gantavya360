@@ -1,0 +1,35 @@
+﻿attraction_id,nepali_npr,saarc_npr,bimstec_npr,chinese_npr,foreign_npr,status,checked_on,source_url,notes
+KV001,0,,500,1000,1000,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Includes Tribhuvan Museum
+KV002,0,,500,500,1000,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Nepali square admission only; foreign ticket includes Patan Museum
+KV003,0,500,,500,1800,conflicting_sources,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Older published rate
+KV003,,500,,500,2000,newer_report,2026-12-06,https://radionepalonline.com/en/2025/07/24/413613.html,Municipality reported revised fee
+KV004,0,50,,200,200,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Child exemption applies
+KV005,0,100,,400,400,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Child exemption applies
+KV006,0,1000,,1000,1000,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Indian nationals exempt; access restrictions apply
+KV007,0,100,,300,300,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Standard admission
+KV009,150,400,,400,400,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Child and group discounts available
+KV011,25,50,,150,150,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Student and camera charges separate
+KV014,200,500,,250,1000,published,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Adult admission; child and student rates separate
+KV010,200,500,,500,1000,published,2026-12-06,https://narayanhitipalacemuseum.com/about/museum-information/,Nepali student 50 NPR; children under 9 and senior citizens exempt
+KV012,30,,500,500,1000,published,2026-12-06,https://ntb.gov.np/en/plan-your-trip/before-you-come/heritage-site-entry-fees,Foreign admission bundled with Patan Durbar Square; avoid double charging
+PK012,150,350,,,750,published,2026-12-06,https://internationalmountainmuseum.org/?page_id=117,Student 80 NPR; resident visa 350 NPR; garden 70 NPR
+KV013,0,20,,50,50,review_required,2026-12-06,https://ntb.gov.np/zh-cn/plan-your-trip/before-you-come/heritage-site-entry-fees,Older official listing; confirm current rates
+KV015,50,200,,100,500,review_required,2026-12-06,https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees,Confirm Godawari Park identity and operator tariff
+PK008,50,,,,100,reported,2026-12-06,https://english.nepalnews.com/s/business/gupteshwar-cave-collects-more-than-rs-500000-in-a-single-day/,Student NPR 35; committee rates reported May 2026
+KV008,,,,,,conflicting_sources,2026-12-06,https://www.landscapesofnepal.com/places/budhanilkantha,Reported free but nationality-specific access requires confirmation
+PK001,0,0,,0,0,secondary_source,2026-12-06,https://uncovernepal.com/insights/pokhara-itinerary/,General lakeside access only; boating separate
+PK002,0,0,,0,0,secondary_source,2026-12-06,https://uncovernepal.com/insights/pokhara-itinerary/,General lake access only; activities separate
+PK005,0,0,,0,0,secondary_source,2026-12-06,https://uncovernepal.com/insights/pokhara-itinerary/,General admission; transport separate
+PK013,,,,,200,secondary_source,2026-12-06,https://www.holidify.com/places/pokhara/gurkha-museum-sightseeing-123776.html,Operator confirmation required
+PK003,,,,,,pending,2026-12-06,https://tourism.pokharamun.gov.np/packages/cluster,Admission fee not confirmed
+PK004,,,,,100,conflicting_sources,2026-12-06,https://smileadventure.com/pokhara-entrance-fee/,Reported tourist rate; exact viewpoint and nationality basis require confirmation
+PK004,,,,,,conflicting_sources,2026-12-06,https://uncovernepal.com/insights/pokhara-itinerary/,Alternative reported viewpoint charge NPR 50; nationality basis unclear
+PK006,,,,,0,secondary_source,2026-12-06,https://smileadventure.com/pokhara-entrance-fee/,Reported free tourist admission; transport separate
+PK007,,,,,100,secondary_source,2026-12-06,https://smileadventure.com/pokhara-entrance-fee/,Reported tourist admission; confirm nationality categories
+PK009,,,,,150,secondary_source,2026-12-06,https://smileadventure.com/pokhara-entrance-fee/,Reported tourist admission
+PK009,50,80,,,150,review_required,2026-12-06,https://uncovernepal.com/insights/caves-in-pokhara/,Reported nationality-specific rates; conflicting Nepali rates exist
+PK010,,,,,150,secondary_source,2026-12-06,https://smileadventure.com/pokhara-entrance-fee/,Separate cave admission
+PK011,,,,,0,secondary_source,2026-12-06,https://smileadventure.com/pokhara-entrance-fee/,Reported free tourist admission
+PK014,,,,,,pending,2026-12-06,https://tourism.pokharamun.gov.np/packages/cluster,Confirm temple admission and separate boat transfer fare
+PK015,,,,,60,review_required,2026-12-06,https://smileadventure.com/pokhara-entrance-fee/,Confirm exact Mahendra Pul viewing location
+KV014,250,1000,,,2000,conflicting_sources,2026-12-06,https://ntnc.org.np/project/central-zoo,Adult rates differ from NTB listing

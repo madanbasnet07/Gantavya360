@@ -1,0 +1,2336 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-05",
+  "verification_scope": "Primary-source confirmation of attraction identity and planning region only. Not a current-access or itinerary-ready certification.",
+  "sources": [
+    {
+      "source_id": "unesco_valley",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/121",
+      "title": "Kathmandu Valley",
+      "evidence_locator": "Seven monument zones listed in the Kathmandu Valley description.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntb_pokhara",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://trade.ntb.gov.np/tourist-destination/pokhara",
+      "title": "Pokhara",
+      "evidence_locator": "Named lake, temple, cave, waterfall and gorge sections.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "pokhara_home",
+      "publisher": "Pokhara Metropolitan City",
+      "url": "https://tourism.pokharamun.gov.np/",
+      "title": "Pokhara Tourism",
+      "evidence_locator": "Top attractions section identifies Sarangkot in Pokhara.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "pokhara_inventory",
+      "publisher": "Pokhara Metropolitan City",
+      "url": "https://tourism.pokharamun.gov.np/packages/cluster",
+      "title": "Tourism product cluster",
+      "evidence_locator": "Municipal attraction inventory; use identity only, not superlatives or dimensions.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntb_budhanilkantha",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://ntb.gov.np/en/budhanilkantha",
+      "title": "Budhanilkantha",
+      "evidence_locator": "Temple identified in northern Kathmandu Valley.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "garden_operator",
+      "publisher": "Garden of Dreams Development Committee",
+      "url": "https://gardenofdreams.org.np/",
+      "title": "Garden of Dreams — Kaiser Mahal, Kathmandu",
+      "evidence_locator": "Operator page identifies garden; page title supplies locality.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntb_narayanhiti",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://ntb.gov.np/en/narayanhiti-palace-museum",
+      "title": "Narayanhiti Palace Museum",
+      "evidence_locator": "Museum identified at Durbarmarg in Kathmandu.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntb_national_museum",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://ntb.gov.np/en/national-museum-of-nepal",
+      "title": "National Museum of Nepal",
+      "evidence_locator": "Museum identified at Chhauni near Swayambhu.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntb_heritage_walk",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://ntb.gov.np/en/heritage-walk",
+      "title": "Heritage walk",
+      "evidence_locator": "Patan section identifies museum and Golden Temple.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntnc_zoo",
+      "publisher": "National Trust for Nature Conservation",
+      "url": "https://www.ntnc.org.np/project/central-zoo",
+      "title": "Central Zoo",
+      "evidence_locator": "Zoo identified at Jawalakhel in Kathmandu Valley.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "nbg_facts",
+      "publisher": "National Botanical Garden",
+      "url": "https://www.nbg.gov.np/pages/factsheet/",
+      "title": "National Botanical Garden fact sheet",
+      "evidence_locator": "Garden identified at Godawari, Lalitpur.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "imm_operator",
+      "publisher": "International Mountain Museum / Nepal Mountaineering Association",
+      "url": "https://internationalmountainmuseum.org/?page_id=117",
+      "title": "Visitor Information",
+      "evidence_locator": "Operator identifies museum at Ratopairo, Pokhara.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "zoo_contact",
+      "publisher": "Central Zoo",
+      "url": "https://centralzoo.org.np/contact-us/",
+      "title": "Contact Us",
+      "evidence_locator": "Operational follow-up: hours differ from NTNC project page.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntb_fees",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/heritage-site-entry-fees",
+      "title": "Heritage site entry fees",
+      "evidence_locator": "Follow-up source for ticket categories and bundled admissions.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    },
+    {
+      "source_id": "ntb_museums_pokhara",
+      "publisher": "Nepal Tourism Board",
+      "url": "https://ntb.gov.np/en/museum-tour-in-pokhara",
+      "title": "Museum Tour in Pokhara",
+      "evidence_locator": "Gurkha museum locality differs from municipal ward listing; resolve exact entrance.",
+      "checked_on": "2026-12-05",
+      "access_method": "web_text",
+      "verification_method": "manual_source_review",
+      "content_reuse": "Factual identifiers and short original evidence notes only; no copied descriptions or images."
+    }
+  ],
+  "attractions": [
+    {
+      "attraction_id": "KV001",
+      "name": "Kathmandu Durbar Square",
+      "planning_region": "Kathmandu Valley",
+      "category": "heritage_square",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "unesco_valley",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Hanuman Dhoka palace square named among valley monument zones."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 120,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV001",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7038889,
+        "longitude": 85.3083333,
+        "source_url": "https://whc.unesco.org/en/list/121/maps/",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "00:00",
+        "closes": "24:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://rujans.com/city-tours/entrance-fees/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Square and indoor museums have different schedules.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV001",
+          "nepali_npr": "0",
+          "saarc_npr": "",
+          "bimstec_npr": "500",
+          "chinese_npr": "1000",
+          "foreign_npr": "1000",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Includes Tribhuvan Museum"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV002",
+      "name": "Patan Durbar Square",
+      "planning_region": "Kathmandu Valley",
+      "category": "heritage_square",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "unesco_valley",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Patan palace square named among valley monument zones."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 90,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "patan_durbar_complex",
+      "related_attraction_ids": [
+        "KV012"
+      ],
+      "follow_up_source_ids": [
+        "ntb_fees"
+      ],
+      "review_notes": [
+        "Resolve bundled admission and visit-time overlap before scheduling square and museum together."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.6726781,
+        "longitude": 85.32519,
+        "source_url": "https://whc.unesco.org/en/list/121/maps/",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "00:00",
+        "closes": "24:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://rujans.com/city-tours/entrance-fees/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Avoid double charging bundled Patan Museum admission.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV002",
+          "nepali_npr": "0",
+          "saarc_npr": "",
+          "bimstec_npr": "500",
+          "chinese_npr": "500",
+          "foreign_npr": "1000",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Nepali square admission only; foreign ticket includes Patan Museum"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV003",
+      "name": "Bhaktapur Durbar Square",
+      "planning_region": "Kathmandu Valley",
+      "category": "heritage_square",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "unesco_valley",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Bhaktapur palace square named among valley monument zones."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 150,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV003",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.6724261,
+        "longitude": 85.4284669,
+        "source_url": "https://whc.unesco.org/en/list/121/maps/",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "00:00",
+        "closes": "24:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://rujans.com/city-tours/entrance-fees/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Confirm heritage ticket coverage and current tariff.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV003",
+          "nepali_npr": "0",
+          "saarc_npr": "500",
+          "bimstec_npr": "",
+          "chinese_npr": "500",
+          "foreign_npr": "1800",
+          "status": "conflicting_sources",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Older published rate"
+        },
+        {
+          "attraction_id": "KV003",
+          "nepali_npr": "",
+          "saarc_npr": "500",
+          "bimstec_npr": "",
+          "chinese_npr": "500",
+          "foreign_npr": "2000",
+          "status": "newer_report",
+          "checked_on": "2026-12-06",
+          "source_url": "https://radionepalonline.com/en/2025/07/24/413613.html",
+          "notes": "Municipality reported revised fee"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV004",
+      "name": "Swayambhunath Stupa",
+      "planning_region": "Kathmandu Valley",
+      "category": "stupa",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "unesco_valley",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Swayambhu named among valley monument zones."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV004",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7144444,
+        "longitude": 85.2925,
+        "source_url": "https://whc.unesco.org/en/list/121/maps/",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "00:00",
+        "closes": "24:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://rujans.com/city-tours/entrance-fees/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Check stair access and alternative entrance.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV004",
+          "nepali_npr": "0",
+          "saarc_npr": "50",
+          "bimstec_npr": "",
+          "chinese_npr": "200",
+          "foreign_npr": "200",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Child exemption applies"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV005",
+      "name": "Boudhanath Stupa",
+      "planning_region": "Kathmandu Valley",
+      "category": "stupa",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "unesco_valley",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Bauddhanath named among valley monument zones."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV005",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7211111,
+        "longitude": 85.3641667,
+        "source_url": "https://whc.unesco.org/en/list/121/maps/",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "00:00",
+        "closes": "24:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://rujans.com/city-tours/entrance-fees/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Respect religious activities and clockwise circulation.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV005",
+          "nepali_npr": "0",
+          "saarc_npr": "100",
+          "bimstec_npr": "",
+          "chinese_npr": "400",
+          "foreign_npr": "400",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Child exemption applies"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV006",
+      "name": "Pashupatinath Temple precinct",
+      "planning_region": "Kathmandu Valley",
+      "category": "temple_complex",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "unesco_valley",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Pashupati religious ensemble named among valley monument zones."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 90,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV006",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Verify eligibility and permitted precinct areas; identity verification does not imply unrestricted temple access."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7105231,
+        "longitude": 85.34884,
+        "source_url": "https://whc.unesco.org/en/list/121/maps/",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "04:00",
+        "closes": "21:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://rujans.com/city-tours/entrance-fees/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Main temple restricted to Hindus; others use permitted viewing areas.",
+        "status": "official_published",
+        "source_url": "https://ntb.gov.np/pashupatinath",
+        "checked_on": "2026-12-06"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV006",
+          "nepali_npr": "0",
+          "saarc_npr": "1000",
+          "bimstec_npr": "",
+          "chinese_npr": "1000",
+          "foreign_npr": "1000",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Indian nationals exempt; access restrictions apply"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV007",
+      "name": "Changu Narayan Temple complex",
+      "planning_region": "Kathmandu Valley",
+      "category": "temple_complex",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "unesco_valley",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Changu Narayan named among valley monument zones."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV007",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7161111,
+        "longitude": 85.43,
+        "source_url": "https://whc.unesco.org/en/list/121/maps/",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm access to inner temple areas.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV007",
+          "nepali_npr": "0",
+          "saarc_npr": "100",
+          "bimstec_npr": "",
+          "chinese_npr": "300",
+          "foreign_npr": "300",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Standard admission"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV008",
+      "name": "Budhanilkantha Temple",
+      "planning_region": "Kathmandu Valley",
+      "category": "temple",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_budhanilkantha",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Temple placed in northern Kathmandu Valley."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 30,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV008",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7781,
+        "longitude": 85.3622,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm visitor access and religious restrictions.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV008",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "",
+          "status": "conflicting_sources",
+          "checked_on": "2026-12-06",
+          "source_url": "https://www.landscapesofnepal.com/places/budhanilkantha",
+          "notes": "Reported free but nationality-specific access requires confirmation"
+        }
+      ],
+      "opening_hours_observation": {
+        "description": "Dawn to dusk",
+        "status": "secondary_source",
+        "source_url": "https://uncovernepal.com/insights/budhanilkantha-temple/",
+        "checked_on": "2026-12-06",
+        "timezone": "Asia/Kathmandu"
+      }
+    },
+    {
+      "attraction_id": "KV009",
+      "name": "Garden of Dreams",
+      "planning_region": "Kathmandu Valley",
+      "category": "garden",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "garden_operator",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Operator identifies public garden at Kaiser Mahal, Kathmandu."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV009",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7141,
+        "longitude": 85.3147,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "09:00",
+        "closes": "21:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "official_published",
+        "source_url": "https://gardenofdreams.org.np/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Confirm current garden visitor rules.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV009",
+          "nepali_npr": "150",
+          "saarc_npr": "400",
+          "bimstec_npr": "",
+          "chinese_npr": "400",
+          "foreign_npr": "400",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Child and group discounts available"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV010",
+      "name": "Narayanhiti Palace Museum",
+      "planning_region": "Kathmandu Valley",
+      "category": "museum",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_narayanhiti",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Museum placed at Durbarmarg, Kathmandu."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 90,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV010",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7156,
+        "longitude": 85.32,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "09:30",
+        "closes": "14:30",
+        "closed_days": [
+          "Tuesday",
+          "Wednesday",
+          "Public holidays"
+        ],
+        "timezone": "Asia/Kathmandu",
+        "status": "official_published",
+        "source_url": "https://narayanhitipalacemuseum.com/about/museum-information/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Closed Tuesday, Wednesday and public holidays.",
+        "status": "official_published",
+        "source_url": "https://narayanhitipalacemuseum.com/about/museum-information/",
+        "checked_on": "2026-12-06"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV010",
+          "nepali_npr": "200",
+          "saarc_npr": "500",
+          "bimstec_npr": "",
+          "chinese_npr": "500",
+          "foreign_npr": "1000",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://narayanhitipalacemuseum.com/about/museum-information/",
+          "notes": "Nepali student 50 NPR; children under 9 and senior citizens exempt"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV011",
+      "name": "National Museum of Nepal",
+      "planning_region": "Kathmandu Valley",
+      "category": "museum",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_national_museum",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Museum placed at Chhauni near Swayambhu."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 90,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV011",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.7056,
+        "longitude": 85.289,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm gallery hours and photography charges.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV011",
+          "nepali_npr": "25",
+          "saarc_npr": "50",
+          "bimstec_npr": "",
+          "chinese_npr": "150",
+          "foreign_npr": "150",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Student and camera charges separate"
+        }
+      ],
+      "opening_hours_observation": {
+        "status": "conflicting_sources",
+        "closed_days": [
+          "Tuesday"
+        ],
+        "observations": [
+          {
+            "description": "Wed-Sun 10:30-16:30; Mon 10:30-14:30",
+            "source_url": "https://www.arrivalguides.com/en/Travelguide/KATHMANDU/doandsee/national-museum-of-nepal-94038"
+          },
+          {
+            "description": "10:30-15:00; Friday until 14:00; public holidays closed",
+            "source_url": "https://www.tourismkathmandu.com/things_to_do/places_of_interest/museum_and_galleries/details/national-museum"
+          }
+        ],
+        "checked_on": "2026-12-06",
+        "timezone": "Asia/Kathmandu"
+      }
+    },
+    {
+      "attraction_id": "KV012",
+      "name": "Patan Museum",
+      "planning_region": "Kathmandu Valley",
+      "category": "museum",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_heritage_walk",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Museum included in Patan heritage context."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "patan_durbar_complex",
+      "related_attraction_ids": [
+        "KV002"
+      ],
+      "follow_up_source_ids": [
+        "ntb_fees"
+      ],
+      "review_notes": [
+        "Resolve bundled admission and visit-time overlap before scheduling square and museum together."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.673,
+        "longitude": 85.3256,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "08:00",
+        "closes": "18:30",
+        "closed_days": null,
+        "timezone": "Asia/Kathmandu",
+        "status": "official_partial",
+        "source_url": "https://patanmuseum.gov.np/content/35/2020/81731799/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Bundled admission with Patan Durbar Square must be handled.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV012",
+          "nepali_npr": "30",
+          "saarc_npr": "",
+          "bimstec_npr": "500",
+          "chinese_npr": "500",
+          "foreign_npr": "1000",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Foreign admission bundled with Patan Durbar Square; avoid double charging"
+        }
+      ]
+    },
+    {
+      "attraction_id": "KV013",
+      "name": "Hiranya Varna Mahavihar (Golden Temple)",
+      "planning_region": "Kathmandu Valley",
+      "category": "temple",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_heritage_walk",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Golden Temple identified in Patan heritage walk."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 30,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV013",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.6753,
+        "longitude": 85.3246,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm religious access and footwear requirements.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV013",
+          "nepali_npr": "0",
+          "saarc_npr": "20",
+          "bimstec_npr": "",
+          "chinese_npr": "50",
+          "foreign_npr": "50",
+          "status": "review_required",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/zh-cn/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Older official listing; confirm current rates"
+        }
+      ],
+      "access_follow_up": {
+        "note": "Remove shoes and leather items; respect religious rituals.",
+        "source_url": "https://touchthehimalaya.com.np/locations/golden-temple-patan",
+        "status": "secondary_source",
+        "checked_on": "2026-12-06"
+      }
+    },
+    {
+      "attraction_id": "KV014",
+      "name": "Central Zoo",
+      "planning_region": "Kathmandu Valley",
+      "category": "zoo",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntnc_zoo",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Zoo placed at Jawalakhel in Kathmandu Valley."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "conflicting_sources",
+      "entry_fees": null,
+      "entry_fees_status": "conflicting_sources",
+      "visit_duration_minutes": 120,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV014",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [
+        "zoo_contact"
+      ],
+      "review_notes": [
+        "NTNC project page and zoo contact page publish different hours; resolve before itinerary use."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 27.6731,
+        "longitude": 85.3109,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm current opening hours and visitor regulations.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV014",
+          "nepali_npr": "200",
+          "saarc_npr": "500",
+          "bimstec_npr": "",
+          "chinese_npr": "250",
+          "foreign_npr": "1000",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Adult admission; child and student rates separate"
+        },
+        {
+          "attraction_id": "KV014",
+          "nepali_npr": "250",
+          "saarc_npr": "1000",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "2000",
+          "status": "conflicting_sources",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntnc.org.np/project/central-zoo",
+          "notes": "Adult rates differ from NTB listing"
+        }
+      ],
+      "opening_hours_observation": {
+        "status": "conflicting_sources",
+        "observations": [
+          {
+            "opens": "10:00",
+            "closes": "19:00",
+            "source_url": "https://centralzoo.org.np/faqs/"
+          },
+          {
+            "opens": "10:00",
+            "summer_closes": "17:00",
+            "winter_closes": "16:00",
+            "source_url": "https://centralzoo.org.np/inside-zoo/"
+          }
+        ],
+        "checked_on": "2026-12-06",
+        "timezone": "Asia/Kathmandu"
+      }
+    },
+    {
+      "attraction_id": "KV015",
+      "name": "National Botanical Garden, Godawari",
+      "planning_region": "Kathmandu Valley",
+      "category": "botanical_garden",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "nbg_facts",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Garden located in Godawari, Lalitpur."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 120,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "KV015",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Source gives garden extent coordinates, not an entrance routing point; no centroid inferred."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "opening_hours_observation": {
+        "opens": "09:00",
+        "closes": "17:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "official_published",
+        "source_url": "https://nbg.gov.np/content/19/park-opening-hours/",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "No private vehicles inside; no plant picking, smoking or pets.",
+        "status": "official_published",
+        "source_url": "https://www.nbg.gov.np/pages/rules/",
+        "checked_on": "2026-12-06"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "KV015",
+          "nepali_npr": "50",
+          "saarc_npr": "200",
+          "bimstec_npr": "",
+          "chinese_npr": "100",
+          "foreign_npr": "500",
+          "status": "review_required",
+          "checked_on": "2026-12-06",
+          "source_url": "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+          "notes": "Confirm Godawari Park identity and operator tariff"
+        }
+      ],
+      "coordinate_candidate": {
+        "latitude": 27.597,
+        "longitude": 85.3833,
+        "source_url": "https://touchthehimalaya.com.np/locations/godawari-botanical-garden",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      }
+    },
+    {
+      "attraction_id": "PK001",
+      "name": "Phewa Lake",
+      "planning_region": "Pokhara",
+      "category": "lake",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_pokhara",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Lake identified in Pokhara overview."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 90,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK001",
+      "related_attraction_ids": [
+        "PK014"
+      ],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Area attraction: select and verify a visitor access point before routing."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.2141,
+        "longitude": 83.9472,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Use a verified lakeside access point; boating separate.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK001",
+          "nepali_npr": "0",
+          "saarc_npr": "0",
+          "bimstec_npr": "",
+          "chinese_npr": "0",
+          "foreign_npr": "0",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://uncovernepal.com/insights/pokhara-itinerary/",
+          "notes": "General lakeside access only; boating separate"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK002",
+      "name": "Begnas Lake",
+      "planning_region": "Pokhara",
+      "category": "lake",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_pokhara",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Lake identified in Pokhara overview."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 90,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK002",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Area attraction: select and verify a visitor access point before routing."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.1739,
+        "longitude": 84.0973,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Use a verified shore access point; boating separate.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK002",
+          "nepali_npr": "0",
+          "saarc_npr": "0",
+          "bimstec_npr": "",
+          "chinese_npr": "0",
+          "foreign_npr": "0",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://uncovernepal.com/insights/pokhara-itinerary/",
+          "notes": "General lake access only; activities separate"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK003",
+      "name": "Rupa Lake",
+      "planning_region": "Pokhara",
+      "category": "lake",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_pokhara",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Lake identified in Pokhara overview."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK003",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Area attraction: select and verify a visitor access point before routing."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.1486,
+        "longitude": 84.1111,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm public shore access.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK003",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "",
+          "status": "pending",
+          "checked_on": "2026-12-06",
+          "source_url": "https://tourism.pokharamun.gov.np/packages/cluster",
+          "notes": "Admission fee not confirmed"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK004",
+      "name": "Sarangkot",
+      "planning_region": "Pokhara",
+      "category": "viewpoint_area",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_home",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Viewpoint listed among Pokhara attractions."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK004",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Area attraction: select and verify a visitor access point before routing."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "opening_hours_observation": {
+        "opens": "07:00",
+        "closes": "21:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://city-buddy.com/en/attractions/Nepal/Pokhara/opening-hours",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Confirm viewpoint entrance and transport access.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK004",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "100",
+          "status": "conflicting_sources",
+          "checked_on": "2026-12-06",
+          "source_url": "https://smileadventure.com/pokhara-entrance-fee/",
+          "notes": "Reported tourist rate; exact viewpoint and nationality basis require confirmation"
+        },
+        {
+          "attraction_id": "PK004",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "",
+          "status": "conflicting_sources",
+          "checked_on": "2026-12-06",
+          "source_url": "https://uncovernepal.com/insights/pokhara-itinerary/",
+          "notes": "Alternative reported viewpoint charge NPR 50; nationality basis unclear"
+        }
+      ],
+      "coordinate_candidate": {
+        "latitude": 28.2437,
+        "longitude": 83.9575,
+        "source_url": "https://mapcarta.com/N520698757",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      }
+    },
+    {
+      "attraction_id": "PK005",
+      "name": "World Peace Pagoda",
+      "planning_region": "Pokhara",
+      "category": "stupa",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_pokhara",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Hilltop stupa identified south of Phewa Lake."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK005",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "opening_hours_observation": {
+        "opens": "05:00",
+        "closes": "17:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://city-buddy.com/en/attractions/Nepal/Pokhara/opening-hours",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Confirm hillside access and walking requirements.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK005",
+          "nepali_npr": "0",
+          "saarc_npr": "0",
+          "bimstec_npr": "",
+          "chinese_npr": "0",
+          "foreign_npr": "0",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://uncovernepal.com/insights/pokhara-itinerary/",
+          "notes": "General admission; transport separate"
+        }
+      ],
+      "coordinate_candidate": {
+        "latitude": 28.20103,
+        "longitude": 83.94474,
+        "source_url": "https://mapcarta.com/W596603713",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      }
+    },
+    {
+      "attraction_id": "PK006",
+      "name": "Pumdikot Mahadev statue",
+      "planning_region": "Pokhara",
+      "category": "religious_monument",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_inventory",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Municipal list identifies Pumdikot monument."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK006",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "access_observation": {
+        "note": "Confirm road and pedestrian access.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK006",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "0",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://smileadventure.com/pokhara-entrance-fee/",
+          "notes": "Reported free tourist admission; transport separate"
+        }
+      ],
+      "coordinate_candidate": {
+        "latitude": 28.1987,
+        "longitude": 83.928,
+        "source_url": "https://touchthehimalaya.com.np/locations/pumdikot-shiva-statue",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      }
+    },
+    {
+      "attraction_id": "PK007",
+      "name": "Davis Falls",
+      "planning_region": "Pokhara",
+      "category": "waterfall",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_inventory",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Municipal list identifies waterfall."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 30,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK007",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.19,
+        "longitude": 83.96,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "06:00",
+        "closes": "18:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://city-buddy.com/en/attractions/Nepal/Pokhara/opening-hours",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Use permitted viewing paths.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK007",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "100",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://smileadventure.com/pokhara-entrance-fee/",
+          "notes": "Reported tourist admission; confirm nationality categories"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK008",
+      "name": "Gupteshwor Mahadev Cave",
+      "planning_region": "Pokhara",
+      "category": "cave",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_inventory",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Municipal list identifies cave separately."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 45,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK008",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.1895,
+        "longitude": 83.9578,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "06:00",
+        "closes": "18:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://city-buddy.com/en/attractions/Nepal/Pokhara/opening-hours",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Confirm cave access and seasonal closure conditions.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK008",
+          "nepali_npr": "50",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "100",
+          "status": "reported",
+          "checked_on": "2026-12-06",
+          "source_url": "https://english.nepalnews.com/s/business/gupteshwar-cave-collects-more-than-rs-500000-in-a-single-day/",
+          "notes": "Student NPR 35; committee rates reported May 2026"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK009",
+      "name": "Mahendra Cave",
+      "planning_region": "Pokhara",
+      "category": "cave",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_inventory",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Municipal list identifies cave separately."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 45,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK009",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.2713,
+        "longitude": 83.9797,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm stairs and accessibility.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK009",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "150",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://smileadventure.com/pokhara-entrance-fee/",
+          "notes": "Reported tourist admission"
+        },
+        {
+          "attraction_id": "PK009",
+          "nepali_npr": "50",
+          "saarc_npr": "80",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "150",
+          "status": "review_required",
+          "checked_on": "2026-12-06",
+          "source_url": "https://uncovernepal.com/insights/caves-in-pokhara/",
+          "notes": "Reported nationality-specific rates; conflicting Nepali rates exist"
+        }
+      ],
+      "opening_hours_observation": {
+        "description": "Daytime; exact hours unavailable",
+        "status": "secondary_source",
+        "source_url": "https://uncovernepal.com/insights/caves-in-pokhara/",
+        "checked_on": "2026-12-06",
+        "timezone": "Asia/Kathmandu"
+      },
+      "access_follow_up": {
+        "note": "Dim underground passages; assess mobility requirements.",
+        "source_url": "https://uncovernepal.com/insights/caves-in-pokhara/",
+        "status": "secondary_source",
+        "checked_on": "2026-12-06"
+      }
+    },
+    {
+      "attraction_id": "PK010",
+      "name": "Bat Cave",
+      "planning_region": "Pokhara",
+      "category": "cave",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_inventory",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Municipal list identifies Bat Cave separately."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 30,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK010",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "opening_hours_observation": {
+        "opens": "09:00",
+        "closes": "18:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "reported",
+        "source_url": "https://city-buddy.com/en/attractions/Nepal/Pokhara/opening-hours",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Confirm cave passage and exit suitability.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK010",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "150",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://smileadventure.com/pokhara-entrance-fee/",
+          "notes": "Separate cave admission"
+        }
+      ],
+      "coordinate_candidate": {
+        "latitude": 28.26778,
+        "longitude": 83.97546,
+        "source_url": "https://mapcarta.com/W568646426",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_follow_up": {
+        "note": "Unlit cave passages; assess accessibility before visiting.",
+        "source_url": "https://uncovernepal.com/insights/caves-in-pokhara/",
+        "status": "secondary_source",
+        "checked_on": "2026-12-06"
+      }
+    },
+    {
+      "attraction_id": "PK011",
+      "name": "Bindhyabasini Temple",
+      "planning_region": "Pokhara",
+      "category": "temple",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_inventory",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Municipal temple inventory identifies shrine."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 30,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK011",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.2378,
+        "longitude": 83.9842,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Confirm inner temple visitor rules.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK011",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "0",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://smileadventure.com/pokhara-entrance-fee/",
+          "notes": "Reported free tourist admission"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK012",
+      "name": "International Mountain Museum",
+      "planning_region": "Pokhara",
+      "category": "museum",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "imm_operator",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Operator places museum at Ratopairo, Pokhara."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 120,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK012",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.19,
+        "longitude": 83.9828,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "09:30",
+        "closes": "17:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "official_published",
+        "source_url": "https://internationalmountainmuseum.org/?page_id=117",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Entrance accessibility ramp provided.",
+        "status": "official_published",
+        "source_url": "https://internationalmountainmuseum.org/?page_id=117",
+        "checked_on": "2026-12-06"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK012",
+          "nepali_npr": "150",
+          "saarc_npr": "350",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "750",
+          "status": "published",
+          "checked_on": "2026-12-06",
+          "source_url": "https://internationalmountainmuseum.org/?page_id=117",
+          "notes": "Student 80 NPR; resident visa 350 NPR; garden 70 NPR"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK013",
+      "name": "Gurkha Memorial Museum",
+      "planning_region": "Pokhara",
+      "category": "museum",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "pokhara_inventory",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Municipal museum inventory identifies Gurkha Museum."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 60,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK013",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [
+        "ntb_museums_pokhara"
+      ],
+      "review_notes": [
+        "NTB museum page describes Pardi while municipal inventory gives ward 16; identity/region verified, exact location unresolved."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "access_observation": {
+        "note": "Confirm precise museum location and visitor rules.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK013",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "200",
+          "status": "secondary_source",
+          "checked_on": "2026-12-06",
+          "source_url": "https://www.holidify.com/places/pokhara/gurkha-museum-sightseeing-123776.html",
+          "notes": "Operator confirmation required"
+        }
+      ],
+      "coordinate_candidate": {
+        "latitude": 28.24621,
+        "longitude": 83.98853,
+        "source_url": "https://mapcarta.com/W564059950",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "opening_hours_observation": {
+        "opens": "08:00",
+        "closes": "16:30",
+        "closed_days": [],
+        "status": "operator_listing",
+        "source_url": "https://gurkhamuseum.org.np/",
+        "checked_on": "2026-12-06",
+        "timezone": "Asia/Kathmandu"
+      }
+    },
+    {
+      "attraction_id": "PK014",
+      "name": "Tal Barahi Temple",
+      "planning_region": "Pokhara",
+      "category": "temple",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_pokhara",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Barahi temple identified on Phewa Lake island."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 30,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK014",
+      "related_attraction_ids": [
+        "PK001"
+      ],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Confirm boat transfer, operating conditions and fare separately from temple admission."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "coordinate_candidate": {
+        "latitude": 28.2074,
+        "longitude": 83.9536,
+        "source_url": "https://www.vtourmap.com/static/index/NepalTour_en.html",
+        "checked_on": "2026-12-06",
+        "status": "site_location_not_verified_entrance"
+      },
+      "access_observation": {
+        "note": "Boat transfer normally required; verify fare and operation.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK014",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "",
+          "status": "pending",
+          "checked_on": "2026-12-06",
+          "source_url": "https://tourism.pokharamun.gov.np/packages/cluster",
+          "notes": "Confirm temple admission and separate boat transfer fare"
+        }
+      ]
+    },
+    {
+      "attraction_id": "PK015",
+      "name": "Seti River Gorge at Mahendra Pul",
+      "planning_region": "Pokhara",
+      "category": "gorge_viewpoint",
+      "category_basis": "project_taxonomy",
+      "identity_region_status": "verified_from_primary_source",
+      "checked_on": "2026-12-05",
+      "evidence": [
+        {
+          "source_id": "ntb_pokhara",
+          "verified_fields": [
+            "name",
+            "planning_region"
+          ],
+          "note": "Mahendra Pul named as gorge viewing location."
+        }
+      ],
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "pending_entrance_verification",
+      "opening_hours": null,
+      "opening_hours_status": "pending",
+      "entry_fees": null,
+      "entry_fees_status": "pending",
+      "visit_duration_minutes": 30,
+      "visit_duration_status": "planning_estimate",
+      "access_rules": null,
+      "access_rules_status": "pending",
+      "itinerary_ready": false,
+      "visit_group_id": "PK015",
+      "related_attraction_ids": [],
+      "follow_up_source_ids": [],
+      "review_notes": [
+        "Registry covers the Mahendra Pul viewing location, not the entire gorge; verify public access and exact routing point."
+      ],
+      "visit_duration_basis": "Project scheduling default excluding travel, queues and transfers; adjustable by user.",
+      "opening_hours_observation": {
+        "opens": "06:00",
+        "closes": "17:00",
+        "closed_days": [],
+        "timezone": "Asia/Kathmandu",
+        "status": "location_review_required",
+        "source_url": "https://city-buddy.com/en/attractions/Nepal/Pokhara/opening-hours",
+        "checked_on": "2026-12-06"
+      },
+      "access_observation": {
+        "note": "Confirm exact Mahendra Pul viewing point.",
+        "status": "review_required"
+      },
+      "entry_fee_observations": [
+        {
+          "attraction_id": "PK015",
+          "nepali_npr": "",
+          "saarc_npr": "",
+          "bimstec_npr": "",
+          "chinese_npr": "",
+          "foreign_npr": "60",
+          "status": "review_required",
+          "checked_on": "2026-12-06",
+          "source_url": "https://smileadventure.com/pokhara-entrance-fee/",
+          "notes": "Confirm exact Mahendra Pul viewing location"
+        }
+      ],
+      "coordinate_candidate": {
+        "latitude": 28.2256,
+        "longitude": 83.991,
+        "source_url": "https://trek.zone/en/nepal/places/895392/mahendrapul-pokhara",
+        "checked_on": "2026-12-06",
+        "status": "locality_only_not_viewpoint"
+      }
+    }
+  ],
+  "enrichment_checked_on": "2026-12-06",
+  "enrichment_status": "partially_verified_observations"
+}
