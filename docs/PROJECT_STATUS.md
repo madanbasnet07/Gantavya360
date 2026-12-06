@@ -8,6 +8,8 @@ Updated: 2026-12-06
 - Verified all seven province relations, including OSM's `Bagamati Province` spelling.
 - Reused cached Koshi and Madhesh results; no successful downloads were repeated.
 - Added the offline cleaning/shortlisting pipeline and OSM-specific tests.
+- Audited the existing curated attraction registry and all major processed datasets without rewriting raw data.
+- Re-ran the registry validator and the focused dataset-validation tests.
 
 ## Modified and created files
 
@@ -27,11 +29,14 @@ Updated: 2026-12-06
 | Province metadata | 7 | n/a |
 | Province discovery | 7 | n/a |
 
+Additional current inventories: attraction registry 30; fee observations 34; hotel catalogue 729 (701 candidates); DoTM fares 280; peaks 480; Wikidata attractions 311; provinces 7; districts 77; local units 775.
+
 Final nationwide CSVs are not present yet.
 
 ## Test results
 
-- `python -m unittest tests.test_osm_attractions`: **11 passed**.
+- `python scripts/validate_attraction_registry.py`: **valid**, 30 attractions (15 per hub), 0 itinerary-ready, 1 hours conflict.
+- Focused suite (`attraction_registry`, OSM, administrative, hotels, DoTM, peaks, Wikidata): **54 passed**.
 - Full discovery is currently blocked by missing optional `numpy` for `test_recommender.py` and `test_saved_model.py`.
 
 ## Current blockers
@@ -41,7 +46,7 @@ Final nationwide CSVs are not present yet.
 
 ## Latest Git commit
 
-`adeffcb` — Harden OSM attraction collection pipeline
+`026a441` — Implement administrative, hotel, transport, peaks and Wikidata preprocessing pipelines with validation tests
 
 ## Pending tasks
 
@@ -50,6 +55,8 @@ Final nationwide CSVs are not present yet.
 - Run the completed-data report and full test suite after installing project test dependencies.
 - Commit and push the completed work to the configured GitHub remote.
 
+Registry readiness currently remains research-grade rather than production-ready: all 30 records have planning-duration estimates, but all coordinates, access rules, fees and operating hours still require entrance-level evidence; none are itinerary-ready.
+
 ## Exact next development step
 
-Run `python -u fetch_attractions_nepal_filtered.py --split --endpoint <working-overpass-endpoint>` and confirm Bagmati cache creation before continuing province by province.
+Run `python -m unittest discover -s tests -p 'test*.py'` after installing the missing `numpy` dependency, then resume `fetch_attractions_nepal_filtered.py --split` only with an available Overpass endpoint; otherwise continue official-source curation for Kathmandu Valley and Pokhara.
