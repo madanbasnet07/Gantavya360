@@ -1,5 +1,7 @@
 # Gantavya360
 
+Public catalog API routes and filtering examples: [Core API documentation](docs/CORE_API_IMPLEMENTATION.md).
+
 A Machine Learning-based integrated travel planning and personalized tourism recommendation system for Nepal. Developed as a BIT (Hons) final-year project.
 
 ## Backend foundation

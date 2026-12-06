@@ -1,5 +1,9 @@
 # Project Status
 
+## Phase 9 — public catalog API
+
+Implemented 13 read-only resources with explicit serializer field allowlists, filters, search, bounded pagination and ordering validation. Added `backend/common/public_api.py`, `backend/common/test_public_api.py`, router configuration and `docs/CORE_API_IMPLEMENTATION.md`. Nine backend tests and all 88 existing tests pass; checks and migration consistency pass. Confirmed 508 unverified destinations and seven review-required records; no verification promotion. Source datasets unchanged. Next: strengthen Phase 8 import completeness/readiness validation before implementing recommendation integration. Phase 9 builds on commit 66d365f; use `git log -1` for latest commit.
+
 Updated: 2026-12-06
 
 ## Phase 8 core domain models and imports
