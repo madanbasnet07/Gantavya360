@@ -1,5 +1,7 @@
 # REST API Contract
 
+Phase 10: guest `POST /api/v1/recommendations/` is implemented; see [Recommendation API](RECOMMENDATION_API.md). Other proposed write endpoints remain deferred.
+
 Phase 9 public catalog endpoints are implemented with trailing slashes. See [Core API implementation](CORE_API_IMPLEMENTATION.md) for authoritative implemented routes, filters and responses. Planning, authentication and admin REST endpoints below remain proposed.
 
 Base path: `/api/v1`. JSON responses include `retrieval_status`, `verification_quality`, and `environment` whenever data is dynamic or sourced.

@@ -10,7 +10,7 @@ from django.db import transaction
 from accounts.models import UserPreference
 from attractions.models import AccessRule, AdmissionFee, Attraction
 from common.models import DataSource, EvidenceObservation
-from destinations.models import Destination
+from destinations.models import Destination, DestinationTag
 from geography.models import District, LocalUnit, Province
 from transportation.models import FareObservation, TransportRoute
 
@@ -85,8 +85,10 @@ class Command(BaseCommand):
         for row in read_csv(ROOT / 'datasets/processed/nepal_destinations_cleaned.csv'):
             defaults = {'name': row['destination_name'], 'province': provinces.get(row.get('province_code')), 'province_code': row.get('province_code',''), 'province_name': row.get('province_name',''), 'verification_status': row.get('verification_status',''), 'tags': [x.strip() for x in row.get('tags','').split(',') if x.strip()]}
             for field in ('culture','adventure','wildlife','sightseeing','history'):
-                defaults[field] = int(float(row[field])) if row.get(field, '') != '' else None
-            _, made = Destination.objects.update_or_create(external_id=row['destination_id'], defaults=defaults)
+                defaults[field] = float(row[field]) if row.get(field, '') != '' else None
+            destination, made = Destination.objects.update_or_create(external_id=row['destination_id'], defaults=defaults)
+            for tag in defaults['tags']:
+                DestinationTag.objects.get_or_create(destination=destination, tag=tag)
             created += made; unchanged += not made
         self.count('destinations', created, 0, unchanged)
 
@@ -101,6 +103,19 @@ class Command(BaseCommand):
         for row in data['attractions']:
             defaults = {'name': row['name'], 'planning_region': row['planning_region'], 'category': row['category'], 'latitude': row.get('latitude'), 'longitude': row.get('longitude'), 'coordinate_status': row.get('coordinate_status','pending'), 'visit_duration_minutes': row.get('visit_duration_minutes'), 'visit_duration_status': row.get('visit_duration_status','pending'), 'itinerary_ready': bool(row.get('itinerary_ready', False)), 'verification_status': row.get('identity_region_status','pending')}
             obj, made = Attraction.objects.update_or_create(external_id=row['attraction_id'], defaults=defaults)
+            registry_source = self.source('https://github.com/madanbasnet07/Gantavya360', 'Gantavya360 registry')
+            snapshot, _ = EvidenceObservation.objects.get_or_create(source=registry_source, entity_type='attraction_snapshot', entity_id=obj.external_id, observed_fields=row, defaults={'verification_quality':'REPORTED','review_status':'PENDING'})
+            obj.evidence.add(snapshot)
+            hours = row.get('opening_hours_observation')
+            if hours:
+                from attractions.models import OpeningHour
+                from datetime import time
+                source = self.source(hours.get('source_url')) or registry_source
+                observation, _ = EvidenceObservation.objects.get_or_create(source=source, entity_type='opening_hours', entity_id=obj.external_id, observed_fields=hours, defaults={'verification_quality':'REPORTED','review_status':'PENDING','observed_on':parse_date(hours.get('checked_on'))})
+                obj.evidence.add(observation)
+                def clock(value):
+                    return time.fromisoformat(value) if value and value != '24:00' else None
+                OpeningHour.objects.get_or_create(attraction=obj, source_observation=observation, defaults={'opens':clock(hours.get('opens')), 'closes':clock(hours.get('closes')), 'status':hours.get('status','reported')})
             created += made; unchanged += not made
             for evidence in row.get('evidence', []):
                 source = sources.get(evidence.get('source_id'))

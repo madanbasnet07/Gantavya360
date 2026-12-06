@@ -17,8 +17,10 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import include, path
 from common.public_api import router
+from recommendations.views import RecommendationView
 
 urlpatterns = [
+    path('api/v1/recommendations/', RecommendationView.as_view()),
     path('admin/', admin.site.urls),
     path('api/v1/', include('common.urls')),
     path('api/v1/', include(router.urls)),

@@ -1,5 +1,9 @@
 # Project Status
 
+## Phase 10
+
+Added missing destination tags and reported opening observations; preserved full attraction snapshots as evidence. Fixed fractional-score truncation in the database import and applied the destination migration. Added guest recommendation API using the unchanged local model, fingerprint validation, cached engine loading and database/model consistency checks. Counts: 515 destinations (508 unverified eligible, seven review-required), 1,588 tags, 30 attractions, 22 opening observations, 82 evidence observations, 90 fee categories, 30 access rules, 279 routes, 837 fares. Tests cover import stability, engine equivalence, guest inference, invalid input and missing-model 503. Remaining limitations: source readiness and previous import counters need further hardening; schedules remain reported and snapshots preserve unresolved details. Next: strengthen domain validation before starting planning or budget services.
+
 ## Phase 9 — public catalog API
 
 Implemented 13 read-only resources with explicit serializer field allowlists, filters, search, bounded pagination and ordering validation. Added `backend/common/public_api.py`, `backend/common/test_public_api.py`, router configuration and `docs/CORE_API_IMPLEMENTATION.md`. Nine backend tests and all 88 existing tests pass; checks and migration consistency pass. Confirmed 508 unverified destinations and seven review-required records; no verification promotion. Source datasets unchanged. Next: strengthen Phase 8 import completeness/readiness validation before implementing recommendation integration. Phase 9 builds on commit 66d365f; use `git log -1` for latest commit.

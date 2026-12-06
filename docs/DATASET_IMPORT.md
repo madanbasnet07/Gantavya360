@@ -1,5 +1,7 @@
 # Dataset Import
 
+Phase 10: destination score fields now preserve fractional source values previously truncated by integer imports. DestinationTag rows are populated from existing comma-separated tags. Opening-hour observations are imported without promotion; full attraction source snapshots preserve missing values, candidate coordinates, conflicts, fee notes and estimates in EvidenceObservation. End-of-day `24:00` remains in source evidence with null typed closing time. Repeat imports preserve the same tag/schedule/evidence counts. Current counts: 515 destinations, 1,588 tags, 30 attractions, 22 opening observations, 82 evidence observations, 90 fee-category rows, 30 access rules, 279 routes and 837 fares. Existing command counters still label existing updated rows as unchanged; use database assertions for idempotency rather than interpreting those counters as a change audit.
+
 The idempotent Django command imports preserved processed/curated inputs without modifying source files:
 
 ```powershell
